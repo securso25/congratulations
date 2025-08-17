@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Congratulations! Claim Your Sony PlayStation 5</title>
+  <meta name="description" content="Congratulations! As a valued customer, claim your Sony PlayStation 5. Hurry, limited time offer! Read real reviews from happy winners.">
+  <meta name="keywords" content="PlayStation 5, Winner, Giveaway, Claim Prize, Reviews, Countdown, Congratulations">
+  <meta name="robots" content="index, follow">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --main-orange: #FF6600;
+      --main-yellow: #FFCC00;
+      --main-bg: #FFF8F2;
+      --main-gray: #222;
+      --main-radius: 1.6em;
+    }
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: var(--main-bg);
+      font-family: 'Nunito Sans', Arial, sans-serif;
+      color: var(--main-gray);
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .congrats-card {
+      background: #fff;
+      border-radius: var(--main-radius);
+      box-shadow: 0 8px 32px 0 rgba(255,102,0,0.14);
+      max-width: 450px;
+      width: 97%;
+      margin: 2.5em auto 2em auto;
+      padding: 2.5em 1.1em 1.9em 1.1em;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      animation: fadeInDown 1.2s cubic-bezier(.82,-0.09,.3,1.22);
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    .congrats-card .ps5-img {
+      width: 120px;
+      margin: 0 auto 1.2em auto;
+      display: block;
+      border-radius: 1em;
+      background: #f7f7f7;
+      box-shadow: 0 3px 14px 0 rgba(0,0,0,0.07);
+      animation: floatAnime 2.4s ease-in-out infinite alternate;
+    }
+    @keyframes floatAnime {
+      0% {transform: translateY(0);}
+      100% {transform: translateY(-18px);}
+    }
+    .congrats-card h1 {
+      font-size: 2em;
+      font-weight: 900;
+      color: var(--main-orange);
+      margin-bottom: .3em;
+      letter-spacing: 1.5px;
+    }
+    .congrats-card .letter {
+      background: linear-gradient(90deg, #FFF6E8 60%, #FFF 100%);
+      border-radius: 1.1em;
+      padding: 1.1em 1.2em;
+      margin-bottom: 1.3em;
+      color: #333;
+      font-size: 1.09em;
+      font-weight: 700;
+      line-height: 1.65;
+      box-shadow: 0 4px 16px 0 rgba(255,200,120,0.07);
+    }
+    .countdown-section {
+      margin: 1.3em 0 1.5em 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7em;
+    }
+    .attention {
+      color: var(--main-orange);
+      font-weight: 900;
+      font-size: 1.1em;
+      letter-spacing: .5px;
+      background: #FFF6E0;
+      border-radius: 1em;
+      padding: .4em .9em;
+      display: inline-block;
+      margin-bottom: 0.5em;
+      animation: blink 1.2s steps(1, start) infinite;
+    }
+    @keyframes blink {
+      50% {opacity: 0.5;}
+    }
+    .countdown {
+      font-size: 2em;
+      font-weight: 900;
+      color: var(--main-yellow);
+      background: var(--main-orange);
+      border-radius: .7em;
+      padding: .2em .7em;
+      letter-spacing: 2px;
+      box-shadow: 0 2px 8px 0 rgba(255,102,0,0.12);
+      display: inline-block;
+      min-width: 150px;
+    }
+    .claim-btn {
+      margin-top: 1.5em;
+      background: linear-gradient(90deg, var(--main-yellow) 60%, var(--main-orange) 100%);
+      color: #fff;
+      font-weight: 900;
+      border: none;
+      border-radius: 2em;
+      padding: 1.1em 3.2em;
+      font-size: 1.18em;
+      cursor: pointer;
+      letter-spacing: 1.5px;
+      box-shadow: 0 4px 20px 0 rgba(255,153,0,0.18);
+      transition: background 0.22s, transform 0.14s;
+      animation: pulseBtn 1.7s infinite;
+    }
+    .claim-btn:hover, .claim-btn:focus {
+      background: linear-gradient(90deg, var(--main-orange) 60%, var(--main-yellow) 100%);
+      transform: scale(1.045);
+    }
+    @keyframes pulseBtn {
+      0% { box-shadow: 0 0 0 0 var(--main-yellow);}
+      70% { box-shadow: 0 0 0 10px transparent;}
+      100% { box-shadow: 0 0 0 0 transparent;}
+    }
+    /* Reviews Section */
+    .reviews-section {
+      width: 100%;
+      max-width: 510px;
+      margin: 2.2em auto 0 auto;
+      background: #fff;
+      border-radius: 1.2em;
+      box-shadow: 0 4px 24px 0 rgba(255,102,0,0.07);
+      padding: 1.2em 1em 1.5em 1em;
+    }
+    .reviews-section h2 {
+      margin: 0 0 1em 0;
+      color: var(--main-orange);
+      font-size: 1.33em;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+    .review {
+      border-bottom: 1px solid #ffe6c3;
+      padding: 1em 0 0.7em 0;
+      margin-bottom: 0.5em;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9em;
+      font-size: 1em;
+    }
+    .review:last-child {
+      border-bottom: none;
+    }
+    .review .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--main-yellow);
+    }
+    .review .review-content {
+      flex: 1;
+    }
+    .review .reviewer {
+      font-weight: 900;
+      color: var(--main-orange);
+      font-size: 1em;
+    }
+    .review .stars {
+      color: #FFC700;
+      font-size: 1.15em;
+      margin-bottom: 0.2em;
+      display: block;
+    }
+    .review .comment-date {
+      color: #bbb;
+      font-size: .89em;
+      margin-top: 0.1em;
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      .congrats-card { padding: 1.1em 0.3em 1em 0.3em; }
+      .reviews-section { padding: .8em .2em 1em .2em;}
+      .review .avatar { width: 36px; height: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="congrats-card">
+    <img src="https://depo.md/images/detailed/5325/87ec1798b435d559808b7a645e074e18.png" alt="Sony PlayStation 5" class="ps5-img" loading="lazy" />
+    <h1>Congratulations!</h1>
+    <div class="letter">
+      Dear Customer,<br>
+      <br>
+      We are thrilled to inform you that you have been selected as a lucky winner of the latest <strong>Sony PlayStation 5</strong>!<br>
+      This exclusive prize is our way of saying thank you for shopping with us and taking part in our monthly lucky draw.<br>
+      <br>
+      Please proceed to claim your prize before the time runs out. We hope you enjoy your new PlayStation and keep shopping for more chances to win!
+      <br><br>
+      With gratitude,<br>
+      <span style="color:#FF6600;font-weight:900;">The Customer Rewards Team</span>
+    </div>
+    <div class="countdown-section">
+      <span class="attention">&#9888; Attention: Offer expires in</span>
+      <span class="countdown" id="countdown">05:00</span>
+    </div>
+    <button class="claim-btn" onclick="alert('Thank you for claiming your PlayStation 5! Our team will contact you soon.')">
+      CLAIM YOUR PRIZE NOW
+    </button>
+  </div>
+  <section class="reviews-section">
+    <h2>What Our Winners Say</h2>
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" class="avatar" alt="John" />
+      <div class="review-content">
+        <span class="reviewer">John D.</span>
+        <span class="stars">★★★★★</span>
+        <span>Unbelievable! I actually received my PS5. Thank you so much for this amazing reward. Shopping here is always a pleasure!</span>
+        <div class="comment-date">2 days ago</div>
+      </div>
+    </div>
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" class="avatar" alt="Sarah" />
+      <div class="review-content">
+        <span class="reviewer">Sarah K.</span>
+        <span class="stars">★★★★★</span>
+        <span>I never thought I'd win, but the process was super easy and real. Highly recommend!</span>
+        <div class="comment-date">5 days ago</div>
+      </div>
+    </div>
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/men/83.jpg" class="avatar" alt="Mike" />
+      <div class="review-content">
+        <span class="reviewer">Mike L.</span>
+        <span class="stars">★★★★★</span>
+        <span>Fast delivery, honest giveaway, and the PlayStation is just perfect. Thank you for making my month!</span>
+        <div class="comment-date">1 week ago</div>
+      </div>
+    </div>
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/women/68.jpg" class="avatar" alt="Linda" />
+      <div class="review-content">
+        <span class="reviewer">Linda G.</span>
+        <span class="stars">★★★★★</span>
+        <span>Best customer experience ever! I got my PS5, and my kids are so happy. I will shop again for sure.</span>
+        <div class="comment-date">1 week ago</div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Simple 5-minute countdown timer
+    let minutes = 5, seconds = 0;
+    const countdownEl = document.getElementById('countdown');
+    const timer = setInterval(() => {
+      if (seconds === 0) {
+        if (minutes === 0) {
+          clearInterval(timer);
+          countdownEl.textContent = "EXPIRED";
+          countdownEl.style.background = "#bbb";
+          countdownEl.style.color = "#fff";
+          return;
+        } else {
+          minutes--;
+          seconds = 59;
+        }
+      } else {
+        seconds--;
+      }
+      countdownEl.textContent = 
+        (minutes < 10 ? "0" : "") + minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+    }, 1000);
+  </script>
+</body>
+</html>
